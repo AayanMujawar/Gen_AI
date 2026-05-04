@@ -1,0 +1,16 @@
+# Virtual environments
+venv/
+env/
+.venv/
+PaperMind/venv/
+
+# Environment variables
+.env
+.env.local
+.env.*
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
